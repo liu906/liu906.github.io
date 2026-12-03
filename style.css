@@ -526,6 +526,8 @@ body {
   white-space: nowrap;
   flex-shrink: 0;
   margin-top: 2px;
+  min-width: 6.5rem;
+  text-align: center;
 }
 
 .service-info {
